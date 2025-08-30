@@ -1,0 +1,73 @@
+name: hotelwala
+description: A hotel staff consultancy app.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  image_picker: ^1.0.7
+  lottie: ^2.6.0
+  font_awesome_flutter: ^10.5.0
+  file_picker: ^6.1.1
+#  carousel_slider: ^4.1.1
+  shared_preferences: ^2.2.2
+
+dependency_overrides:
+  file_picker:
+    git:
+      url: https://github.com/miguelpruivo/flutter_file_picker.git
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icon:
+  android: true
+  ios: false  # Set to true if you're building for iOS too
+  image_path: "assets/icon.png"
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        default_package: file_picker
+      ios:
+        default_package: file_picker
+  uses-material-design: true
+  assets:
+      - assets/hotelwala_logo.png
+      - assets/owner_icon.png
+      - assets/staff_icon.png
+      - assets/working_animation.json
+      - assets/bell_boy.jpg
+      - assets/bartender.jpg
+      - assets/Banquet.jpg
+      - assets/south_indian.jpg
+      - assets/front_desk.jpg
+      - assets/housekeeping.jpg
+      - assets/manager.jpg
+      - assets/chef.jpg
+      - assets/hotel_dummy.jpg
+      - assets/hotel1.jpg
+      - assets/hotel2.jpg
+      - assets/hotel3.jpg
+      - assets/hotel4.jpg
+      - assets/aadhar_sample.jpg
+      - assets/user1.png
+      - assets/hotelimage1.jpg
+      - assets/hotelimage2.jpg
+      - assets/hotelimage3.jpg
+      - assets/hotelimage4.jpg
+
+
